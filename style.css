@@ -1,0 +1,27 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+
+}
+body{
+text-align: center;
+padding: 100px;
+background-color: rgb(116, 138, 179);
+}
+textarea{
+    color:white;
+    background-color: dimgrey;
+    box-shadow: rgb(200, 140, 140);
+    font-weight: 100;
+    font-size: larger;
+    border-color: aqua;
+
+}
+h1{
+    color: antiquewhite;
+    padding-top: 10px;
+}
+#result{
+    color: crimson;
+}
